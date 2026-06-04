@@ -1,0 +1,15 @@
+name: BoltWagers-Wagers
+version: 1.0.0
+main: com.izaz.boltwagers.wagers.BoltWagersWagers
+author: izaz
+softdepend: [Retention]
+
+commands:
+  wager:
+    description: Wagers admin commands
+    aliases: [duels, duel]
+
+permissions:
+  boltwagers.admin:
+    description: Admin commands
+    default: op

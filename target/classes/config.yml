@@ -1,0 +1,11 @@
+# BoltWagers - Wagers Server Configuration
+
+redis:
+  host: "172.18.0.1"
+  port: 6379
+  password: ""
+
+# The name of the KitPvP server in your BungeeCord config
+kitpvp-server-name: "kitpvp"
+
+

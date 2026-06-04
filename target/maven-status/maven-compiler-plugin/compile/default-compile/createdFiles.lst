@@ -1,0 +1,11 @@
+com\izaz\boltwagers\wagers\commands\WagerCommand.class
+com\izaz\boltwagers\wagers\utils\BungeeUtil.class
+com\izaz\boltwagers\wagers\managers\MatchManager$PendingJoinData.class
+com\izaz\boltwagers\wagers\managers\MatchManager$PendingMatchData.class
+com\izaz\boltwagers\wagers\managers\RedisManager.class
+com\izaz\boltwagers\wagers\managers\MatchManager.class
+com\izaz\boltwagers\wagers\utils\MessageConfig.class
+com\izaz\boltwagers\wagers\managers\MatchManager$SpectateRequest.class
+com\izaz\boltwagers\wagers\BoltWagersWagers.class
+com\izaz\boltwagers\wagers\managers\RedisManager$1.class
+com\izaz\boltwagers\wagers\managers\MatchManager$ActiveWager.class
